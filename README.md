@@ -1,73 +1,103 @@
+<div align="center">
+  <h1><code>&gt; ./krishna_singh.sh</code></h1>
 
-<!-- Header -->
-<div align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineer;Python+%26+Workflow+Automation;QA+Engineer+%E2%80%94+Ensuring+Zero-Bug+Releases" alt="Typing SVG" />
 
-# 👋 Hey, I'm Krishna Singh
+  <br /><br />
 
-**Python Developer | DevOps Enthusiast**  
-Building Backend Applications · Automating Workflows · Cloud Infrastructure · Always Learning
-
-![Python Developer](https://img.shields.io/badge/-Python_Developer-blue)
-![DevOps](https://img.shields.io/badge/-DevOps-blue)
-![Open to Collaborate](https://img.shields.io/badge/Open%20to%20Collaborate-378ADD?style=flat-square&labelColor=E6F1FB&color=E6F1FB)
-
+  <p>
+    <a href="https://www.linkedin.com/in/krishna-singh-46a210258/">
+      <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    </a>
+    <a href="https://krishna-portfolio.krishna02092004.workers.dev/">
+      <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Portfolio" />
+    </a>
+    <a href="mailto:krishna02092004@gmail.com">
+      <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    </a>
+  </p>
 </div>
 
----
-
-## 👨‍💻 About Me
-I am actively developing my skills as a **Python Developer**, with a focus on **Python, FastApi, Backend Development, REST APIs, SQL, and Database Management**.
-
-Alongside Development, I am interested in **DevOps, Automation, CI/CD, Cloud Infrastructure, and AWS**.
-
-- 🐍 Learning and building projects with Python and FastApi
-- ⚙️ Interested in Devops and Backend Development
-- ☁️ Exploring DevOps, CI/CD, AWS, and Cloud Infrastructure
-- 🚀 Always learning and building new projects
-
-📫 Reach me at [krishna02092004@gmail.com](mailto:krishna02092004@gmail.com)  
-📍 Based in Mumbai, India · Open to Python Developer, Devops and Backend Development opportunities
 
 ---
 
-## 🌐 Socials
+## ⚡ What I Actually Do
+💼 Currently working as a **QA Engineer at upGrad**, where I focus on business and functional testing of applications, validating API requests and responses, and performing database testing to verify data accuracy, integrity, and consistency—ensuring every release is reliable and production-ready.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-singh-46a210258/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@KrSna_Techie)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:singhkrishnaumeshchandra@gmail.com)
+I approach engineering from three different perspectives — **Quality, Infrastructure, and Intelligence.**
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🛡️ Break It
+**QA Engineering**
+
+<sub>Role · QA Engineer @ upGrad</sub>
+
+- 🔍 REST API validation
+- 🗄️ Database testing & data integrity
+- 🧪 Functional & end-to-end testing
+- 🐞 Defect identification & root-cause analysis
+- ✅ Application reliability & release quality
+
+</td>
+<td width="33%" valign="top">
+
+### ☁️ Ship It
+**Cloud & DevOps**
+
+<sub>Focus · Cloud Infrastructure</sub>
+
+- ☁️ AWS: EC2, S3, VPC, IAM
+- 🐧 Linux & Bash scripting
+- 🐳 Docker & containerization
+- ⚙️ Jenkins & CI/CD pipelines
+- 🏗️ Infrastructure as Code (IaC)
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 Scale It
+**AI & Automation**
+
+<sub>Focus · Intelligent Engineering</sub>
+
+- 🧠 Generative AI & LLMs
+- 🤖 AI Agents & workflow automation
+- ✍️ Prompt Engineering
+- 🛠️ AI-powered developer tools
+- 🔗 AI × Cloud × DevOps integration
+
+</td>
+</tr>
+</table>
+ 
+ > Good QA finds what's broken. Great DevOps prevents it from breaking again. Smart AI does both at scale. 🚀
+
+### 🧰 Tech Stack
+
+**Testing & QA**  
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+**Languages & Databases**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+
+**Cloud, DevOps & Tools**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+
+
 
 ---
-
-# 💻 Tech Stack
-
-### 🐍 Backend & Development
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### ☁️ DevOps & Cloud
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=KrSna02-09&theme=radical&hide_border=false&include_all_commits=true&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=KrSna02-09&theme=radical&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=KrSna02-09&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
